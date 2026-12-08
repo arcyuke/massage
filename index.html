@@ -6,9 +6,9 @@
   <meta name="theme-color" content="#f8f6f2">
   <meta name="description" content="Классический и расслабляющий массаж в Новосибирске рядом с Нарымским сквером. Железнодорожная, 15/1. Сеансы 60 и 90 минут. Запись в Telegram и по телефону.">
   <title>Массажный кабинет в Новосибирске</title>
-  <link rel="icon" href="./assets/favicon.png" type="image/png" sizes="96x96">
-  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="icon" href="./assets/site-icon.webp" type="image/webp" sizes="96x96">
+  <link rel="apple-touch-icon" href="./assets/site-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css?v=illustrations">
   <script src="./gallery.js" defer></script>
 </head>
 <body>
@@ -16,7 +16,7 @@
   <header class="header">
     <div class="container header-inner">
       <a class="brand" href="#main">
-        <img src="./assets/mark.webp" alt="" width="60" height="32">
+        <img src="./assets/site-mark.webp" alt="" width="60" height="26">
         <span>Массажный кабинет</span>
       </a>
       <nav class="navigation" aria-label="Разделы сайта">
@@ -47,10 +47,13 @@
           </a>
         </div>
       </div>
-      <div class="hero-photos">
-        <img class="hero-session" src="./assets/session.webp" alt="Мастер делает массаж спины" width="364" height="480" fetchpriority="high">
-        <img class="hero-room" src="./assets/room.webp" alt="Массажный стол в кабинете" width="320" height="480" decoding="async">
-      </div>
+      <figure class="hero-visual">
+        <div class="hero-photos">
+          <img class="hero-session" src="./assets/illustration-session.webp" alt="Иллюстрация массажа спины" width="631" height="960" fetchpriority="high">
+          <img class="hero-room" src="./assets/illustration-room.webp" alt="Иллюстрация массажного кабинета" width="361" height="960" decoding="async">
+        </div>
+        <figcaption class="image-note">Иллюстрации из объявления</figcaption>
+      </figure>
     </section>
 
     <section class="services" id="services" aria-labelledby="services-title">
@@ -86,16 +89,22 @@
       </div>
       <div class="gallery" id="materials">
         <figure>
-          <a class="photo-link" href="./assets/therapist.webp" data-gallery aria-label="Открыть фото мастера">
-            <img src="./assets/therapist.webp" alt="Мастер у массажного стола" width="320" height="480" loading="lazy" decoding="async">
+          <a class="photo-link" href="./assets/illustration-uniform.webp" data-gallery aria-label="Открыть иллюстрацию рабочей формы">
+            <img src="./assets/illustration-uniform.webp" alt="Иллюстрация мастера в рабочей форме" width="597" height="960" loading="lazy" decoding="async">
           </a>
-          <figcaption>Мастер</figcaption>
+          <figcaption>Рабочая форма</figcaption>
         </figure>
         <figure>
-          <a class="photo-link" href="./assets/workspace.webp" data-gallery aria-label="Открыть фото рабочего места">
-            <img src="./assets/workspace.webp" alt="Массажный стол у окна" width="360" height="480" loading="lazy" decoding="async">
+          <a class="photo-link" href="./assets/illustration-technique.webp" data-gallery aria-label="Открыть иллюстрацию массажа ног">
+            <img src="./assets/illustration-technique.webp" alt="Иллюстрация массажа ног" width="533" height="583" loading="lazy" decoding="async">
           </a>
-          <figcaption>Рабочее место</figcaption>
+          <figcaption>Сеанс</figcaption>
+        </figure>
+        <figure>
+          <a class="photo-link" href="./assets/illustration-towels.webp" data-gallery aria-label="Открыть иллюстрацию рабочего места">
+            <img src="./assets/illustration-towels.webp" alt="Иллюстрация полотенец на массажном столе" width="638" height="367" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Полотенца</figcaption>
         </figure>
       </div>
     </section>
@@ -109,10 +118,10 @@
           <a class="button map-button" href="https://yandex.ru/maps/?text=%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA%2C%20%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D0%B0%D1%8F%2C%2015%2F1" target="_blank" rel="noopener noreferrer">Открыть Яндекс Карты</a>
         </div>
         <figure>
-          <a class="photo-link" href="./assets/entrance.webp" data-gallery aria-label="Открыть фото входа в здание">
-            <img src="./assets/entrance.webp" alt="Стеклянный вход в здание на Железнодорожной, 15/1" width="500" height="333" loading="lazy" decoding="async">
+          <a class="photo-link" href="./assets/illustration-facade.webp" data-gallery aria-label="Открыть изображение входа в здание">
+            <img src="./assets/illustration-facade.webp" alt="Изображение входа в здание на Железнодорожной, 15/1 из объявления" width="715" height="496" loading="lazy" decoding="async">
           </a>
-          <figcaption>Вход в здание</figcaption>
+          <figcaption>Вход в здание · изображение из объявления</figcaption>
         </figure>
       </div>
     </section>
@@ -124,14 +133,14 @@
   </footer>
 
   <dialog class="lightbox" aria-labelledby="photo-caption">
-    <form method="dialog"><button class="lightbox-close" aria-label="Закрыть фото">×</button></form>
+    <form method="dialog"><button class="lightbox-close" aria-label="Закрыть изображение">×</button></form>
     <figure>
       <img alt="">
       <figcaption id="photo-caption"></figcaption>
     </figure>
     <div class="photo-controls">
-      <button type="button" data-step="-1" aria-label="Предыдущее фото">‹</button>
-      <button type="button" data-step="1" aria-label="Следующее фото">›</button>
+      <button type="button" data-step="-1" aria-label="Предыдущее изображение">‹</button>
+      <button type="button" data-step="1" aria-label="Следующее изображение">›</button>
     </div>
   </dialog>
 </body>
